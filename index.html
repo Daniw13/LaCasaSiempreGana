@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La casa siempre gana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="panel-fichas" class="info-panel">
+        <h2>Fichas</h2>
+        <div class="row">Inicial: <span>100</span></div>
+        <div class="row">Actual: <span id="fichas-actuales" class="val">100</span></div>
+    </div>
+
+    <div id="panel-stats" class="info-panel">
+        <h2>Probabilidades</h2>
+        <div class="row">Victoria: <span id="prob-val" class="val-alt">47.37%</span></div>
+        <div class="row">Casa: <span class="val-alt" style="color:#ff4d4d">5.26%</span></div>
+    </div>
+
+    <div class="game-container">
+        <div class="roulette-wrapper">
+            <div class="marker">▼</div>
+            <canvas id="ruleta" width="380" height="380"></canvas>
+        </div>
+        
+        <div class="controls">
+            <div class="bet-options">
+                <input type="radio" id="red" name="color" value="red" checked>
+                <label for="red" class="l-red">ROJO</label>
+                
+                <input type="radio" id="black" name="color" value="black">
+                <label for="black" class="l-black">NEGRO</label>
+                
+                <input type="radio" id="green" name="color" value="green">
+                <label for="green" class="l-green">VERDE</label>
+            </div>
+
+            <div class="bet-selector">
+                <button class="btn-qty" id="btn-minus">-</button>
+                <div id="current-bet">10</div>
+                <button class="btn-qty" id="btn-plus">+</button>
+            </div>
+            
+            <button id="spin-btn" class="btn-main btn-spin">APOSTAR</button>
+            <button id="quit-btn" class="btn-main btn-quit">RETIRARSE</button>
+            
+            <div id="status-msg"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
