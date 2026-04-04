@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La casa siempre gana</title>
+    <title>La Casa Siempre Gana</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -50,6 +50,33 @@
             <div id="status-msg"></div>
         </div>
     </div>
+
+    <section>
+        <h2>¿Por qué la casa siempre gana?</h2>
+        <p>Aunque parece un juego de azar justo, la ruleta está diseñada con una trampa matemática llamada <strong>"House Edge"</strong> (Ventaja de la Casa).</p>
+        
+        <div>
+            <h3>El Factor Verde (0 y 00)</h3>
+            <p>En la ruleta americana hay 38 casillas en total. Si apuestas al <strong>Rojo</strong>, esperarías tener un 50% de probabilidad, pero la realidad es:</p>
+            <p class="formula">En una ruleta americana tienes 18 espacios rojos, 18 negros y 2 verdes (0 y 00), para un total de 38 espacios.
+                Si apuestas al rojo:
+                Probabilidad de ganar = 18 dividido entre 38 = 0.4736 (o 47.36%)
+            </p>
+            <p>El casino no te paga según el riesgo real (38 casillas), sino como si solo hubiera 36. Esas 2 casillas verdes son su ganancia garantizada.</p>
+        </div>
+
+        <div>
+            <h3>Valor Esperado</h3>
+            <p>Si apuestas 100 pesos al rojo:
+                Valor Esperado = (Probabilidad de ganar * Ganancia) - (Probabilidad de perder * Pérdida)
+            </p>
+            <p class="formula">Valor Esperado = (0.4736 * 100) - (0.5264 * 100)
+
+
+                Valor Esperado = 47.36 - 52.64 = -5.28</p>
+            <p>Esto significa que <strong>estadísticamente pierdes $5.26 por cada $100 apostados</strong>. A largo plazo, el azar se estabiliza y la casa absorbe todo tu capital.</p>
+        </div>
+    </section>
 
     <script src="script.js"></script>
 </body>
